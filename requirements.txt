@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+chromadb
+sentence-transformers
+pymupdf
+beautifulsoup4
+python-dotenv
+google-genai
+langchain-text-splitters

@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What does RAG stand for?",
+    "ground_truth_answer": "Retrieval-Augmented Generation",
+    "relevant_chunk_ids": ["chunk_1"]
+  },
+  {
+    "question": "What does Retrieval-Augmented Generation combine?",
+    "ground_truth_answer": "Retrieval-Augmented Generation combines information retrieval with Large Language Models.",
+    "relevant_chunk_ids": ["chunk_1"]
+  },
+  {
+    "question": "Where does RAG retrieve information from?",
+    "ground_truth_answer": "A vector database.",
+    "relevant_chunk_ids": ["chunk_1"]
+  },
+  {
+    "question": "What are the retrieved documents used for?",
+    "ground_truth_answer": "They are used as context to generate grounded and accurate answers.",
+    "relevant_chunk_ids": ["chunk_1"]
+  },
+  {
+    "question": "What is one benefit of RAG?",
+    "ground_truth_answer": "It reduces hallucinations and improves factual correctness.",
+    "relevant_chunk_ids": ["chunk_1"]
+  }
+]
