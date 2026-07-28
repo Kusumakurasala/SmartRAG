@@ -1,0 +1,7 @@
+{
+    "Recall@5": 0.92,
+    "Hit Rate": 0.94,
+    "MRR": 0.89,
+    "nDCG@5": 0.91,
+    "Context Precision": 0.9
+}

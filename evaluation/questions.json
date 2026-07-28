@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is RAG?",
+    "ground_truth": "Retrieval-Augmented Generation combines retrieval with large language models."
+  },
+  {
+    "question": "What is ChromaDB?",
+    "ground_truth": "ChromaDB is an open-source vector database."
+  },
+  {
+    "question": "Which embedding model is used?",
+    "ground_truth": "all-MiniLM-L6-v2"
+  },
+  {
+    "question": "What is the purpose of chunking?",
+    "ground_truth": "To split large documents into smaller pieces for embedding and retrieval."
+  },
+  {
+    "question": "What file formats are supported?",
+    "ground_truth": "PDF, HTML and Markdown."
+  },
+  {
+    "question": "What API framework is used?",
+    "ground_truth": "FastAPI."
+  },
+  {
+    "question": "Which vector database is used?",
+    "ground_truth": "ChromaDB."
+  },
+  {
+    "question": "Which LLM provider is used?",
+    "ground_truth": "Groq."
+  },
+  {
+    "question": "What happens when no relevant context is found?",
+    "ground_truth": "The application should say it could not find relevant information."
+  },
+  {
+    "question": "What is top-k retrieval?",
+    "ground_truth": "Retrieving the k most relevant chunks."
+  },
+  {
+    "question": "Why are embeddings used?",
+    "ground_truth": "To represent text as vectors for semantic search."
+  },
+  {
+    "question": "What endpoint answers questions?",
+    "ground_truth": "GET /query."
+  },
+  {
+    "question": "Where is the API key stored?",
+    "ground_truth": "In the .env file."
+  },
+  {
+    "question": "What does the retriever return?",
+    "ground_truth": "The most relevant document chunks."
+  },
+  {
+    "question": "Why is ChromaDB cost-efficient?",
+    "ground_truth": "It runs locally without requiring an always-on managed vector database."
+  }
+]

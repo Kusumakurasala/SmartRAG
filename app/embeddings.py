@@ -1,25 +1,26 @@
 from sentence_transformers import SentenceTransformer
-from chunker import chunk_documents
-from ingestion import load_documents
+
+from app.chunker import chunk_documents
+from app.ingestion import load_documents
 
 # Load embedding model
 model = SentenceTransformer("all-MiniLM-L6-v2")
 
 
 def create_embeddings(chunks):
-    embeddings = []
+    vectors = []
 
     for chunk in chunks:
-        vector = model.encode(chunk["text"]).tolist()
+        embedding = model.encode(chunk["text"]).tolist()
 
-        embeddings.append({
+        vectors.append({
             "id": chunk["id"],
             "text": chunk["text"],
-            "source": chunk["source"],
-            "embedding": vector
+            "embedding": embedding,
+            "source": chunk["source"]
         })
 
-    return embeddings
+    return vectors
 
 
 if __name__ == "__main__":
@@ -29,9 +30,4 @@ if __name__ == "__main__":
 
     vectors = create_embeddings(chunks)
 
-    print(f"\nTotal Embeddings: {len(vectors)}")
-
-    print("-" * 40)
-    print("ID:", vectors[0]["id"])
-    print("Source:", vectors[0]["source"])
-    print("Embedding Dimension:", len(vectors[0]["embedding"]))
+    print(f"Created Embeddings: {len(vectors)}")

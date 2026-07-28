@@ -1,5 +1,5 @@
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from ingestion import load_documents
+from app.ingestion import load_documents
 
 
 def chunk_documents(documents, chunk_size=500, chunk_overlap=50):
@@ -29,21 +29,6 @@ if __name__ == "__main__":
     chunks = chunk_documents(docs)
 
     print(f"\nTotal Chunks: {len(chunks)}")
-
-    for chunk in chunks:
-        print("-" * 40)
-        print(chunk["id"])
-        print(chunk["text"])
-
-
-if __name__ == "__main__":
-    from ingestion import load_documents
-
-    docs = load_documents("data/raw_documents")
-
-    chunks = chunk_documents(docs)
-
-    print("Total Chunks:", len(chunks))
 
     for chunk in chunks:
         print("-" * 40)
